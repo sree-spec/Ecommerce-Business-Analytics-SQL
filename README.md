@@ -84,4 +84,4 @@ The schema script is a reconstruction of the local database and should be checke
 
 ## Author
 
-Sreehari S — Independent SQL portfolio project for entry-level data analyst preparation.
+Sreehari S — 
